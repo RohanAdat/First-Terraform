@@ -18,6 +18,6 @@ resource "aws_instance" "dev_instance" {
   instance_type = "t2.medium"
   subnet_id     = aws_subnet.dev_subnet.id
   tags = {
-    Name = "dev_instance"
+    Name = "rohan_instance"
   }
 }
