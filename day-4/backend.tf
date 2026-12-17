@@ -4,6 +4,6 @@ terraform {
     key          = "dev/terraform.tfstate"
     region       = "us-east-1"
     encrypt      = true
-    # use_lockfile = true # Native S3 locking (replaces dynamodb_table)
+    use_lockfile = true # Native S3 locking (replaces dynamodb_table)
   }
 }
